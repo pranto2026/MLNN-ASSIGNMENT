@@ -1,4 +1,4 @@
-# MLNN 2026A Assignment Support
+# MLNN 2026A Assignment
 
 ## Included
 - `ml_nn_assignment.py`: reproducible data-cleaning, EDA, Random Forest and XGBoost workflow.
